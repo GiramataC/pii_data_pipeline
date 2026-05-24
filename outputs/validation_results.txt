@@ -1,0 +1,5 @@
+=== VALIDATION REPORT ===
+Duplicate IDs: 0
+Invalid income rows: 0
+Invalid account_status rows: 10
+DOB validation applied (coercion check in cleaning step)

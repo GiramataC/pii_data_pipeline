@@ -1,0 +1,2 @@
+Cleaning completed successfully.
+Applied: name formatting, email normalization, phone cleanup, date parsing, income validation

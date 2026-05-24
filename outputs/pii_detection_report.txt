@@ -1,0 +1,6 @@
+=== PII DETECTION REPORT ===
+Valid email patterns found: 10
+Valid phone patterns found: 7
+
+PII Columns Detected:
+first_name, last_name, email, phone, date_of_birth, address

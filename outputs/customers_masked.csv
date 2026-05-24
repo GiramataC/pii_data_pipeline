@@ -1,0 +1,11 @@
+customer_id,first_name,last_name,email,phone,date_of_birth,address,income,account_status,created_date
+1,J***,D***,j***@gmail.com,***-***-4567,1985-**-** 00:00:00,[MASKED ADDRESS],75000.0, active,2024-01-10 00:00:00
+2,J***,S***,j***@company.com,***-***-6543,UNKNOWN,[MASKED ADDRESS],95000.0, active,2024-01-11 00:00:00
+3,N***,J***,b***@email.com,***-***-5678,1988-**-** 00:00:00,[MASKED ADDRESS],UNKNOWN, suspended,2024-01-12 00:00:00
+4,M***,B***,m***@gmail.com,***-***-6789,UNKNOWN,[MASKED ADDRESS],120000.0,UNKNOWN,UNKNOWN
+5,R***,N***,r***@yahoo.com,***-***-7890,2005-**-** 00:00:00,[MASKED ADDRESS],55000.0, active,UNKNOWN
+6,P***,D***,p***@gmail.com,***-***-8901,UNKNOWN,[MASKED ADDRESS],82000.0, active,2024-01-16 00:00:00
+7,M***,M***,m***@work.com,***-***-9012,UNKNOWN,[MASKED ADDRESS],98000.0, active,2024-01-17 00:00:00
+8,S***,W***,s***@gmail.com,***-***-0123,UNKNOWN,[MASKED ADDRESS],105000.0, inactive,2024-01-18 00:00:00
+9,D***,M***,d***@hotmail.com,***-***-0123,UNKNOWN,[MASKED ADDRESS],110000.0, active,2024-01-19 00:00:00
+10,J***,T***,j***@company.net,***-***-1234,UNKNOWN,[MASKED ADDRESS],88000.0, active,UNKNOWN

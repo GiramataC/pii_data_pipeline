@@ -1,0 +1,29 @@
+=== DATA QUALITY REPORT ===
+
+Missing Values (%):
+customer_id        0.0
+first_name        10.0
+last_name         10.0
+email              0.0
+phone              0.0
+date_of_birth      0.0
+address           20.0
+income            10.0
+account_status    10.0
+created_date       0.0
+dtype: float64
+
+Duplicate customer_id: 0
+
+Data Types:
+customer_id         int64
+first_name         object
+last_name          object
+email              object
+phone              object
+date_of_birth      object
+address            object
+income            float64
+account_status     object
+created_date       object
+dtype: object
