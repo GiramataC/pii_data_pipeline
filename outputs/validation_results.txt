@@ -1,5 +1,20 @@
 === VALIDATION REPORT ===
-Duplicate IDs: 0
-Invalid income rows: 0
-Invalid account_status rows: 10
-DOB validation applied (coercion check in cleaning step)
+
+customer_id uniqueness: PASS (0 duplicate(s))
+[customer_id] PASS – rule: 'Must be a positive integer' – 0/10 row(s) failed
+[first_name] PASS – rule: '2-50 chars, alphabetic' – 0/10 row(s) failed
+[last_name] PASS – rule: '2-50 chars, alphabetic' – 0/10 row(s) failed
+[email] PASS – rule: 'Valid email format' – 0/10 row(s) failed
+[phone] PASS – rule: 'Format XXX-XXX-XXXX' – 0/10 row(s) failed
+[date_of_birth] PASS – rule: 'Valid YYYY-MM-DD, age 0-150' – 0/10 row(s) failed
+[address] PASS – rule: '10-200 chars' – 0/10 row(s) failed
+[income] PASS – rule: '0 ≤ income ≤ $10 M' – 0/10 row(s) failed
+[account_status] FAIL – rule: 'active | inactive | suspended' – 1/10 row(s) failed
+[created_date] PASS – rule: 'Valid YYYY-MM-DD, not future' – 0/10 row(s) failed
+
+--- Row-level failures ---
+customer_id    row   column           rule                                value
+-------------------------------------------------------------------------------
+4              3     account_status   active | inactive | suspended       'UNKNOWN'
+
+Summary: 1 failure(s) across 100 checks (10 rows × 10 rules).

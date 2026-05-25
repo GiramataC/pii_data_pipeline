@@ -1,2 +1,14 @@
-Cleaning completed successfully.
-Applied: name formatting, email normalization, phone cleanup, date parsing, income validation
+=== CLEANING LOG ===
+
+[first_name] Title-cased. Missing before: 1 → filled with 'UNKNOWN': 1.
+[last_name] Title-cased. Missing before: 1 → filled with 'UNKNOWN': 1.
+[email] Lowercased and stripped. Missing: 0.
+[phone] Normalised to XXX-XXX-XXXX. Invalid/unfixable: 0.
+[date_of_birth] Parsed to YYYY-MM-DD. Unparseable/missing before: 1 → filled 'UNKNOWN': 7.
+[created_date] Parsed to YYYY-MM-DD. Unparseable/missing before: 1 → filled 'UNKNOWN': 3.
+[income] Coerced to numeric. Negative values nulled: 0. Over $10M nulled: 0. Missing before: 1 → after: 1.
+[address] Stripped whitespace. Missing before: 2 → filled 'UNKNOWN': 2.
+[account_status] Stripped whitespace + lowercased. Missing before: 1. Invalid values replaced with 'UNKNOWN': 1.
+
+Shape unchanged: (10, 10) → (10, 10).
+All transformations complete.

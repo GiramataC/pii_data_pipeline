@@ -1,1 +1,52 @@
-BEFORE/AFTER SAMPLE GENERATED
+=== PII MASKING — BEFORE / AFTER SAMPLE ===
+
+Showing first 3 rows. All 5 masking strategies applied.
+
+--- customer_id 1 ---
+  first_name          BEFORE: John
+  first_name          AFTER:  J***
+  last_name           BEFORE: Doe
+  last_name           AFTER:  D***
+  email               BEFORE: john.doe@gmail.com
+  email               AFTER:  j***@gmail.com
+  phone               BEFORE: 555-123-4567
+  phone               AFTER:  ***-***-4567
+  date_of_birth       BEFORE: 1985-03-15
+  date_of_birth       AFTER:  1985-**-**
+  address             BEFORE: 123 Main St New York NY 10001
+  address             AFTER:  [MASKED ADDRESS]
+
+--- customer_id 2 ---
+  first_name          BEFORE: Jane
+  first_name          AFTER:  J***
+  last_name           BEFORE: Smith
+  last_name           AFTER:  S***
+  email               BEFORE: jane.smith@company.com
+  email               AFTER:  j***@company.com
+  phone               BEFORE: 555-987-6543
+  phone               AFTER:  ***-***-6543
+  date_of_birth       BEFORE: UNKNOWN
+  date_of_birth       AFTER:  UNKNOWN
+  address             BEFORE: UNKNOWN
+  address             AFTER:  UNKNOWN
+
+--- customer_id 3 ---
+  first_name          BEFORE: UNKNOWN
+  first_name          AFTER:  UNKNOWN
+  last_name           BEFORE: Johnson
+  last_name           AFTER:  J***
+  email               BEFORE: bob.johnson@email.com
+  email               AFTER:  b***@email.com
+  phone               BEFORE: 555-234-5678
+  phone               AFTER:  ***-***-5678
+  date_of_birth       BEFORE: 1988-11-08
+  date_of_birth       AFTER:  1988-**-**
+  address             BEFORE: 456 Oak Ave Los Angeles CA 90001
+  address             AFTER:  [MASKED ADDRESS]
+
+Masking strategies applied:
+  first_name / last_name : first initial + *** (e.g. John → J***)
+  email                  : first char + ***@domain (e.g. john@g.com → j***@g.com)
+  phone                  : ***-***-XXXX (last 4 digits retained)
+  address                : [MASKED ADDRESS]
+  date_of_birth          : YYYY-**-** (year retained, month+day masked)

@@ -1,6 +1,35 @@
 === PII DETECTION REPORT ===
-Valid email patterns found: 10
-Valid phone patterns found: 7
 
-PII Columns Detected:
-first_name, last_name, email, phone, date_of_birth, address
+Dataset: 10 rows, 10 columns.
+
+--- Regex detection ---
+Email patterns detected:  10/10 rows (100%)
+Phone patterns detected:  10/10 rows (100%)  [multi-format regex: handles dashes, dots, parentheses, unformatted]
+
+--- PII column inventory ---
+Column             Severity   Non-null rows    Category
+--------------------------------------------------------------------------------
+first_name         High       9                Direct identifier – name
+  → Combined with last_name creates full identity.
+last_name          High       9                Direct identifier – name
+  → Combined with first_name creates full identity.
+email              High       10               Contact information
+  → Enables direct contact, account takeover, and phishing.
+phone              High       10               Contact information
+  → Enables direct contact and SIM-swap attacks.
+date_of_birth      Critical   10               Sensitive personal data
+  → Used for identity verification; combined with name/address = identity theft.
+address            Critical   8                Location data
+  → Physical location; enables stalking, credit fraud.
+income             Medium     9                Financial data
+  → Reveals financial status; useful in fraud and social engineering.
+customer_id        Medium     10               Quasi-identifier
+  → Not PII alone, but acts as a key that links all other fields. Enables re-identification if cross-referenced with another dataset.
+
+--- Breach impact assessment ---
+If this dataset were exposed, the following individuals would be at risk:
+  Critical / high identity-theft risk (score ≥ 4/5): 10 individual(s)
+  Medium risk (score 2-3/5):                         0 individual(s)
+  Low risk   (score < 2/5):                          0 individual(s)
+
+Key risk factors: DOB + full name + address + email together constitute sufficient information for credit-fraud and identity-theft attacks. This dataset is classified as HIGH SENSITIVITY under GDPR Article 4(1) and should not be shared, stored unencrypted, or used in non-production environments without full masking applied.

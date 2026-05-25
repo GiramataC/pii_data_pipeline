@@ -1,1 +1,26 @@
-Loaded dataset with shape: (10, 10)
+=== PIPELINE EXECUTION REPORT ===
+Run started: 2026-05-25 10:58:44
+
+Steps:
+  [PASS] 1. Load raw CSV                               0.04s
+       Input shape: 10 rows × 10 columns
+  [PASS] 2. Data quality profiling                     0.03s
+  [PASS] 3. PII detection (raw data)                   0.01s
+  [PASS] 4. Data cleaning                              0.04s
+       Cleaned shape: 10 rows × 10 columns
+  [PASS] 5. Validation (post-clean)                    0.00s
+  [PASS] 6. PII masking                                0.01s
+       Masked shape:  10 rows × 10 columns
+
+Total runtime: 0.15s
+Run completed: 2026-05-25 10:58:44
+
+Output files:
+  outputs/data_quality_report.txt
+  outputs/pii_detection_report.txt
+  outputs/cleaning_log.txt
+  outputs/customers_cleaned.csv
+  outputs/validation_results.txt
+  outputs/customers_masked.csv
+  outputs/masked_sample.txt
+  outputs/pipeline_execution_report.txt

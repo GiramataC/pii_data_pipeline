@@ -1,29 +1,45 @@
 === DATA QUALITY REPORT ===
 
-Missing Values (%):
-customer_id        0.0
-first_name        10.0
-last_name         10.0
-email              0.0
-phone              0.0
-date_of_birth      0.0
-address           20.0
-income            10.0
-account_status    10.0
-created_date       0.0
-dtype: float64
+--- Missing values ---
+  customer_id            0 / 10  (  0.0%)
+  first_name             1 / 10  ( 10.0%)  ← ACTION REQUIRED
+  last_name              1 / 10  ( 10.0%)  ← ACTION REQUIRED
+  email                  0 / 10  (  0.0%)
+  phone                  0 / 10  (  0.0%)
+  date_of_birth          0 / 10  (  0.0%)
+  address                2 / 10  ( 20.0%)  ← ACTION REQUIRED
+  income                 1 / 10  ( 10.0%)  ← ACTION REQUIRED
+  account_status         1 / 10  ( 10.0%)  ← ACTION REQUIRED
+  created_date           0 / 10  (  0.0%)
 
-Duplicate customer_id: 0
+--- Uniqueness ---
+  customer_id duplicates: 0
 
-Data Types:
-customer_id         int64
-first_name         object
-last_name          object
-email              object
-phone              object
-date_of_birth      object
-address            object
-income            float64
-account_status     object
-created_date       object
-dtype: object
+--- Data types (raw) ---
+  customer_id          int64
+  first_name           object
+  last_name            object
+  email                object
+  phone                object
+  date_of_birth        object
+  address              object
+  income               float64
+  account_status       object
+  created_date         object
+
+--- Format issues ---
+  phone: 3 row(s) with non-standard format
+  date_of_birth: 1 row(s) with unparseable date
+  created_date: 1 row(s) with unparseable date
+
+--- Categorical values (account_status) ---
+  'active': 7
+  'suspended': 1
+  'nan': 1  ← INVALID
+  'inactive': 1
+
+--- Income range ---
+  min:     55000.0
+  max:     120000.0
+  missing: 1
+  negative values: 0
